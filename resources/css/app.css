@@ -6,15 +6,17 @@
 
 @theme {
     --font-sans: 'Be Vietnam Pro', ui-sans-serif, system-ui, -apple-system, sans-serif;
-    --color-meta-black: #0e0e11;
-    --color-meta-surface: #17171c;
-    --color-meta-card: #1f1f26;
-    --color-meta-crimson: #a81c26;
-    --color-meta-crimson-bright: #c82330;
-    --color-meta-crimson-dark: #6b0f16;
-    --color-meta-gold: #e6c15a;
-    --color-meta-gold-light: #f9e29c;
-    --color-meta-gold-dark: #b38728;
+    --color-meta-ivory: #faf7f2;
+    --color-meta-surface: #ffffff;
+    --color-meta-admin-bg: #f6f7f9;
+    --color-meta-ink: #1e1b18;
+    --color-meta-muted: #57534e;
+    --color-meta-crimson: #b91c28;
+    --color-meta-crimson-bright: #d12432;
+    --color-meta-crimson-dark: #8f111c;
+    --color-meta-gold: #d4a537;
+    --color-meta-gold-light: #f6dd8d;
+    --color-meta-gold-dark: #9a6b13;
 }
 
 @layer base {
@@ -23,66 +25,69 @@
     }
 
     body {
-        background-color: var(--color-meta-black);
-        color: #f5f5f7;
+        background-color: var(--color-meta-ivory);
+        color: var(--color-meta-ink);
         font-family: var(--font-sans);
     }
 }
 
 .bg-meta-festive {
     background:
-        radial-gradient(circle at 15% 10%, rgba(168, 28, 38, 0.32) 0%, transparent 45%),
-        radial-gradient(circle at 85% 15%, rgba(230, 193, 90, 0.16) 0%, transparent 42%),
-        radial-gradient(circle at 50% 90%, rgba(107, 15, 22, 0.35) 0%, transparent 55%),
-        linear-gradient(180deg, #110b0d 0%, #0d0d10 55%, #130b0d 100%);
+        radial-gradient(circle at 12% 10%, rgba(212, 165, 55, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 88% 12%, rgba(185, 28, 40, 0.08) 0%, transparent 42%),
+        radial-gradient(circle at 50% 95%, rgba(212, 165, 55, 0.10) 0%, transparent 55%),
+        linear-gradient(180deg, #fffdf9 0%, #faf6ee 55%, #fdfaf3 100%);
 }
 
 .text-gold-gradient {
-    background: linear-gradient(135deg, #fff1b8 0%, #e6c15a 45%, #c5952c 75%, #f9e29c 100%);
+    background: linear-gradient(135deg, #9a6b13 0%, #c8911f 45%, #b91c28 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
 }
 
 .btn-gold-gradient {
-    background: linear-gradient(135deg, #f6dd8d 0%, #d8ac3f 50%, #b88720 100%);
-    color: #161108;
-    box-shadow: 0 8px 25px -6px rgba(230, 193, 90, 0.45);
+    background: linear-gradient(135deg, #f5d36c 0%, #dfb037 55%, #c58f1c 100%);
+    color: #2c1d06;
+    box-shadow: 0 8px 22px -6px rgba(197, 143, 28, 0.42);
     transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
 
 .btn-gold-gradient:hover {
-    filter: brightness(1.07);
+    filter: brightness(1.04);
     transform: translateY(-1px);
-    box-shadow: 0 12px 30px -6px rgba(230, 193, 90, 0.6);
+    box-shadow: 0 12px 26px -6px rgba(197, 143, 28, 0.55);
 }
 
 .btn-crimson-gradient {
-    background: linear-gradient(135deg, #c82330 0%, #991822 60%, #740f17 100%);
-    color: #fff8e7;
-    box-shadow: 0 8px 24px -6px rgba(168, 28, 38, 0.55);
+    background: linear-gradient(135deg, #d12432 0%, #b31926 55%, #8f111c 100%);
+    color: #ffffff;
+    box-shadow: 0 8px 22px -6px rgba(185, 28, 40, 0.4);
     transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
 
 .btn-crimson-gradient:hover {
-    filter: brightness(1.08);
+    filter: brightness(1.06);
     transform: translateY(-1px);
+    box-shadow: 0 12px 26px -6px rgba(185, 28, 40, 0.5);
 }
 
 .gold-border-glow {
-    border: 1px solid rgba(230, 193, 90, 0.35);
-    box-shadow: 0 0 0 1px rgba(230, 193, 90, 0.08), 0 20px 50px -15px rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(212, 165, 55, 0.35);
+    box-shadow:
+        0 0 0 1px rgba(212, 165, 55, 0.08),
+        0 18px 45px -16px rgba(139, 92, 42, 0.14);
 }
 
 /* Lucky Envelope Styling */
 .envelope-card {
     position: relative;
     overflow: hidden;
-    background: linear-gradient(165deg, #c9202d 0%, #9c1520 55%, #6d0d15 100%);
-    border: 1.5px solid rgba(244, 208, 111, 0.55);
+    background: linear-gradient(165deg, #d12432 0%, #b31926 55%, #8a111b 100%);
+    border: 1.5px solid rgba(244, 208, 111, 0.7);
     box-shadow:
-        0 14px 30px -10px rgba(0, 0, 0, 0.75),
-        inset 0 1px 0 rgba(255, 238, 180, 0.35);
+        0 14px 28px -10px rgba(138, 17, 27, 0.35),
+        inset 0 1px 0 rgba(255, 243, 200, 0.45);
     transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
 }
 
@@ -93,20 +98,20 @@
     left: -10%;
     width: 120%;
     height: 36%;
-    background: linear-gradient(180deg, #df2a38 0%, #a51824 100%);
-    border-bottom: 2px solid rgba(244, 208, 111, 0.65);
+    background: linear-gradient(180deg, #e02d3b 0%, #b31926 100%);
+    border-bottom: 2px solid rgba(244, 208, 111, 0.75);
     border-bottom-left-radius: 50% 45%;
     border-bottom-right-radius: 50% 45%;
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
+    box-shadow: 0 5px 12px rgba(92, 12, 18, 0.22);
     pointer-events: none;
 }
 
 .envelope-card.is-interactive:hover {
     transform: translateY(-6px) scale(1.03);
-    border-color: rgba(249, 226, 156, 0.95);
+    border-color: #f4d06f;
     box-shadow:
-        0 20px 38px -10px rgba(168, 28, 38, 0.65),
-        0 0 24px rgba(230, 193, 90, 0.28);
+        0 20px 36px -10px rgba(185, 28, 40, 0.42),
+        0 0 22px rgba(212, 165, 55, 0.35);
 }
 
 .envelope-card.is-interactive:hover .envelope-seal {
@@ -114,18 +119,18 @@
 }
 
 .envelope-seal {
-    background: radial-gradient(circle at 30% 30%, #fff2be 0%, #e6c15a 55%, #a87b1e 100%);
+    background: radial-gradient(circle at 30% 30%, #fff4c8 0%, #e6c15a 55%, #b38422 100%);
     color: #5c0c12;
     box-shadow:
-        0 4px 14px rgba(0, 0, 0, 0.4),
-        inset 0 1px 2px rgba(255, 255, 255, 0.7);
+        0 4px 12px rgba(92, 12, 18, 0.28),
+        inset 0 1px 2px rgba(255, 255, 255, 0.75);
     transition: transform 0.28s ease;
 }
 
 .envelope-shimmer {
     position: absolute;
     inset: 0;
-    background: linear-gradient(115deg, transparent 30%, rgba(255, 238, 180, 0.2) 48%, transparent 65%);
+    background: linear-gradient(115deg, transparent 30%, rgba(255, 244, 200, 0.28) 48%, transparent 65%);
     transform: translateX(-120%);
     pointer-events: none;
 }
@@ -136,18 +141,24 @@
 
 .envelope-card.is-shaking {
     animation: envelopeShake 0.55s ease-in-out infinite;
-    border-color: #f9e29c;
-    box-shadow: 0 0 32px rgba(249, 226, 156, 0.55);
+    border-color: #f4d06f;
+    box-shadow: 0 0 30px rgba(212, 165, 55, 0.55);
 }
 
 .envelope-card.is-opened-winner {
-    background: linear-gradient(165deg, #2d1b0c 0%, #1d140b 55%, #120d08 100%);
-    border: 2px solid #f4d06f;
-    box-shadow: 0 0 30px rgba(230, 193, 90, 0.35);
+    background: linear-gradient(165deg, #fff9eb 0%, #fdefc8 55%, #f7e1a0 100%);
+    border: 2px solid #d4a537;
+    box-shadow: 0 14px 30px -10px rgba(212, 165, 55, 0.4);
+}
+
+.envelope-card.is-opened-winner::before {
+    background: linear-gradient(180deg, #fffcf3 0%, #f9e6b3 100%);
+    border-bottom-color: rgba(212, 165, 55, 0.65);
+    box-shadow: 0 4px 10px rgba(180, 130, 30, 0.14);
 }
 
 .envelope-card.is-locked {
-    opacity: 0.42;
+    opacity: 0.45;
     filter: grayscale(0.35);
     cursor: not-allowed;
 }
